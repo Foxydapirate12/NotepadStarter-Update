@@ -131,6 +131,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\utils;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <PrecompiledHeader>
       </PrecompiledHeader>
       <WarningLevel>Level3</WarningLevel>
@@ -142,6 +143,9 @@
       <SubSystem>NotSet</SubSystem>
       <AdditionalOptions> /SUBSYSTEM:WINDOWS,"6.00" %(AdditionalOptions)</AdditionalOptions>
     </Link>
+    <ResourceCompile>
+  <AdditionalIncludeDirectories>$(ProjectDir)..\utils;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+</ResourceCompile>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
     <ClCompile>

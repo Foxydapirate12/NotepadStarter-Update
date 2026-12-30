@@ -9,3 +9,5 @@ Release
 /ipch
 /*.aps
 .vs
+.vscode
+.fake
